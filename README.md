@@ -44,6 +44,6 @@
 
 ## 下载与运行
 
-正式版支持 **Windows 64 位**。打开发布页，在 **Assets** 下载 `ShootGun.exe`，双击即可运行。游戏资源已内嵌，主菜单提供三个独立存档槽。 [下载 ShootGun](https://github.com/tiger520250/GunShot/releases)
+正式版支持 **Windows 64 位**。打开发布页，在 **Assets** 下载 `ShootGun.exe`，双击即可运行。游戏资源已内嵌，主菜单提供三个独立存档槽。 [下载 ShootGun](https://github.com/tiger520250/-ShootGun-/releases)
 
-遇到闪退、卡关或操作异常，可以在 GitHub 提交反馈。请附上游戏版本、出问题的地点和复现步骤，有截图也可以一并附上。 [反馈问题](https://github.com/tiger520250/GunShot/issues)
+遇到闪退、卡关或操作异常，可以在 GitHub 提交反馈。请附上游戏版本、出问题的地点和复现步骤，有截图也可以一并附上。 [反馈问题](https://github.com/tiger520250/-ShootGun-/issues)
